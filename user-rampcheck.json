@@ -1,0 +1,57 @@
+{
+  "app": "RAMPCHECK",
+  "type": "users",
+  "version": "1.1",
+  "exportedAt": "2026-12-07T17:18:06.450Z",
+  "users": [
+    {
+      "name": "Yudha Samudra",
+      "username": "yudha",
+      "password": "1234",
+      "role": "admin",
+      "photo": "images/profile.jpg"
+    },
+    {
+      "name": "Yudha",
+      "username": "admin",
+      "password": "1208",
+      "role": "admin",
+      "photo": "images/profile.jpg"
+    },
+    {
+      "name": "Solihin",
+      "username": "solihin",
+      "password": "1234",
+      "role": "user",
+      "photo": "images/olay.jpg"
+    },
+    {
+      "name": "Ramdan",
+      "username": "ramdan",
+      "password": "1234",
+      "role": "user",
+      "photo": "images/efil.jpg"
+    },
+    {
+      "name": "Dicky",
+      "username": "dicky",
+      "password": "1234",
+      "role": "user",
+      "photo": "images/enyum.jpg"
+    },
+    {
+      "name": "Samba",
+      "username": "samba",
+      "password": "1234",
+      "role": "user",
+      "photo": "images/samba.jpg"
+    },
+    {
+      "name": "Indra",
+      "username": "indra",
+      "password": "1234",
+      "role": "user",
+      "photo": "images/aceng.jpg"
+    }
+  ]
+}
