@@ -1,0 +1,71 @@
+{
+  "app": "RAMPCHECK",
+  "type": "users",
+  "version": "1.1",
+  "exportedAt": "2026-12-11T09:11:02.550Z",
+  "users": [
+    {
+      "name": "Yudha",
+      "username": "admin",
+      "password": "1208",
+      "role": "admin",
+      "photo": "images/profile.jpg"
+    },
+    {
+      "name": "Solihin",
+      "username": "solihin",
+      "password": "1234",
+      "role": "user",
+      "photo": "images/olay.jpg"
+    },
+    {
+      "name": "Samba",
+      "username": "samba",
+      "password": "1234",
+      "role": "user",
+      "photo": "images/samba.jpg"
+    },
+    {
+      "name": "Indra",
+      "username": "indra",
+      "password": "1234",
+      "role": "user",
+      "photo": "images/aceng.jpg"
+    },
+    {
+      "name": "Dicky",
+      "username": "diky",
+      "password": "1234",
+      "role": "user",
+      "photo": "images/enyum.jpg"
+    },
+    {
+      "name": "Ramdan",
+      "username": "ramdan",
+      "password": "1234",
+      "role": "user",
+      "photo": "images/efil.jpg"
+    },
+    {
+      "name": "Dicky",
+      "username": "dicky",
+      "password": "1234",
+      "role": "user",
+      "photo": "images/enyum.jpg"
+    },
+    {
+      "name": "Ferry",
+      "username": "fery",
+      "password": "1234",
+      "role": "user",
+      "photo": ""
+    },
+    {
+      "name": "Yudha Samudra",
+      "username": "yudha",
+      "password": "1234",
+      "role": "admin",
+      "photo": "images/profile.jpg"
+    }
+  ]
+}
